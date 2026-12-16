@@ -202,8 +202,8 @@ Lower-level work, mostly standard library only:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=RamonAf90&layout=compact&langs_count=6&hide=perl,c&hide_border=true&card_width=400&theme=github_dark&bg_color=00000000">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RamonAf90&layout=compact&langs_count=6&hide=perl,c&hide_border=true&card_width=400&title_color=0A66C2" alt="Most used languages: Python, TypeScript, JavaScript, Go, HTML, CSS">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RamonAf90&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RamonAf90" alt="Repositories per language: Go, Python, JavaScript, TypeScript, HTML, C">
   </picture>
 </p>
 
