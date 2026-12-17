@@ -1,4 +1,4 @@
-<h1 align="center">Rahman Amani Fard</h1>
+<h1 align="center">Ramon Amani Fard</h1>
 
 <p align="center">
   <b>Full-stack engineer</b> &nbsp;·&nbsp; Python / Go / TypeScript &nbsp;·&nbsp; kood/Sisu graduate
